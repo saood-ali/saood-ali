@@ -34,7 +34,7 @@
 
   <h3>Tech Stack</h3>
 
-  <h4>💻 Programming Languages</h4>
+  <h4> Programming Languages</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp&theme=dark" width="48" alt="C++" title="C++" />
@@ -43,7 +43,7 @@
     <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" width="48" alt="Python" title="Python" />
   </p>
 
-  <h4>⚙️ Backend, Frameworks & Messaging</h4>
+  <h4> Backend, Frameworks & Messaging</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" width="48" alt="Node.js" title="Node.js" />
@@ -54,7 +54,7 @@
     <img src="https://go-skill-icons.vercel.app/api/icons?i=socketio&theme=dark" width="48" alt="Socket.IO" title="Socket.IO" />
   </p>
 
-  <h4>⚛️ Frontend & Web Frameworks</h4>
+  <h4> Frontend & Web Frameworks</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="48" alt="React" title="React" />
@@ -64,7 +64,7 @@
     <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss&theme=dark" width="48" alt="Tailwind CSS" title="Tailwind CSS" />
   </p>
 
-  <h4>💾 Databases & Caching</h4>
+  <h4> Databases & Caching</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql&theme=dark" width="48" alt="PostgreSQL" title="PostgreSQL" />
@@ -74,7 +74,7 @@
     <img src="https://go-skill-icons.vercel.app/api/icons?i=sqlite&theme=dark" width="48" alt="SQLite" title="SQLite" />
   </p>
 
-  <h4>🚀 Cloud, DevOps & Development Tools</h4>
+  <h4> Cloud, DevOps & Development Tools</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker" />
@@ -86,7 +86,7 @@
     <img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions" title="GitHub Actions" />
   </p>
 
-  <h4>🧪 Testing & Automation</h4>
+  <h4> Testing & Automation</h4>
 
   <p>
     <img src="https://go-skill-icons.vercel.app/api/icons?i=vitest&theme=dark" width="48" alt="Vitest" title="Vitest" />
